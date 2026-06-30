@@ -1,0 +1,12 @@
+th , td {
+    width: 150px;
+}
+
+.first {
+    text-align: center;
+    background-color: pink;
+}
+
+.yellowbg {
+    background-color: yellow;
+}

@@ -1,0 +1,148 @@
+.cont {
+    width: 100%;
+    height: 300px;
+    color: white;
+    height: 500px;
+    display: flex;
+    font-size: 40px;
+}
+
+.orange , .blue {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 500px;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.blue {
+    background-color: blue;
+}
+
+/* SECOND */
+
+.secCont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    
+}
+
+.secCont img {
+    width: 400px;
+    height: 400px;
+}
+
+/* THIRD */
+
+.thirdCon {
+    background-color: orange;
+    width: 100%;
+    height: fit-content;
+    font-size: 50px;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.num {
+    width: 350px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green {
+    background-color: green;
+}
+
+.bluee {
+    background-color: blue;
+}
+
+.purple {
+    background-color: purple;
+}
+
+.gray {
+    background-color: gray;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.orangee {
+    background-color: rgb(255, 215, 139);
+}
+
+.red {
+    background-color: red;
+}
+
+.lightgray {
+    background-color: lightgray;
+}
+
+.lightgreen {
+    background-color: lightseagreen;
+}
+
+/* FOUR */
+
+.contFour {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2%;
+}
+
+.top {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+
+}
+
+.contFour .big {
+    width: 62%;
+    height: 300px;
+    background-color: navy;
+}
+
+.mid {
+    width: 31%;
+    height: 300px;
+}
+
+.small {
+    width: 95%;
+    height: 150px;
+}
+
+/* LAST */
+
+.last {
+    align-items: center;
+    width: 80%;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.ver {
+    height: 500px;
+    width: 11%;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: nowrap;
+}

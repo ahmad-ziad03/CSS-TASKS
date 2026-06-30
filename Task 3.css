@@ -1,0 +1,152 @@
+.center-One {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cardOne {
+    width: 50%;
+    color: white;
+    background-color: rgba(35, 83, 137, 0.614);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cardOne .sign {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.cardOne .formOne {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.cardOne input {
+    border-radius: 5px;
+    border: 0;
+    height: 40px;
+    margin: 10px 0;
+}
+
+.names {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.fname {
+    width: 45%;
+}
+
+.full-input {
+    width: 95%;
+
+}
+
+.accept {
+    font-size: 13px;
+    position: relative;
+}
+
+.accept::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border: 1px gray solid;
+    position: absolute;
+    left: -15px;
+    top: 2px;
+}
+
+.cardOne button {
+    width: 70%;
+    height: 30px;
+    border-radius: 30px;
+    border: 0;
+    background-color: rgb(180, 110, 110);
+    color: rgb(127, 88, 88);
+}
+
+.cardOne span {
+    text-decoration: underline;
+}
+
+/* SECOND */
+
+.two {
+    background-color: rgb(180, 92, 220);
+    height: 500px;
+    width: 100%;
+}
+
+.cardTwo {
+    background-color: white;
+    width: 80%;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.inputs {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.head {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+.cardTwo input {
+    width: 80%;
+    height: 35px;
+    margin: 10px 0;
+    border-radius: 100px;
+    position: relative;
+    background-color: rgb(236, 235, 235);
+    border: 0;
+}
+
+.cardTwo input::placeholder {
+    margin-left: 10px;
+    position: absolute;
+}
+
+.cardTwo button {
+    width: 80%;
+    height: 35px;
+    border-radius: 100px;
+    border: 0;
+    color: white;
+    background-color: rgb(45, 200, 45);
+    font-weight: bold;
+}
+
+.cardTwo p {
+    font-size: 13px;
+}
+
+.cardTwo span {
+    font-size: 13px;
+    color: rgb(45, 200, 45);
+}
+
+.cardTwo form {
+    margin-bottom: 60px;
+}

@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+}
+
+.firstSection {
+    background-color: rgb(215, 115, 185);
+    height: 400px;
+}
+
+.firstSection h2 {
+    margin-left: 20px;
+}
+
+.container {
+    height: fit-content;
+    display: flex;
+    align-items: center;}
+
+.firstArt {
+    width: 20%;
+    height: 100px;
+    background-color: #ffff;
+    margin-top: 20px;
+    overflow: hidden;
+    margin-left: 30px;
+}
+
+.showOver {
+    width: 80%;
+    height: 80px;
+    overflow: scroll;
+    margin-top: 30px;
+    border-top: 2px black solid;
+    border-bottom: 2px black solid;
+    position: relative;
+    left: 10%;
+    font-weight: bold;
+}
+
+/* SECOND */
+
+.head {
+    margin-top: 30px;
+}
+
+.two {
+    flex-direction: column;
+    align-items: start;
+}
+
+.head , .two {
+    background-color: palegoldenrod;
+}
+
+.artTwo {
+    width: 60%;
+    height: fit-content;
+    background-color: white;
+    border: 1px black solid;
+}
+
+h3 {
+    margin: 30px 10px;
+}
+
+.brown {
+    background-color: orange;
+    font-weight: bold;
+}
+
+.yellow {
+    font-weight: bold;
+}
+
+.dot {
+        border: 3px red dotted;
+}
+
+.dotted {
+    border: 3px red dotted;
+    margin: 0 5px;
+}
+
+/* THIRD */
+
+
+.last div {
+    width: 50%;
+    margin: 20px;
+}
+
+.last img {
+    width: 20%;
+    height: 500px;
+    position: fixed;
+    right: 20px;
+    top: calc(50% - 250px);
+}
